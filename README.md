@@ -5,7 +5,7 @@ Highlight a command, error, or log in WezTerm on macOS. Press **Cmd+E** to revie
 ## Setup
 
 1. Install [WezTerm](https://wezterm.org/install/macos.html) and the [Perplexity CLI](https://github.com/perplexityai/perplexity). Run `perplexity login` if you haven't signed in. Check that `perplexity computer exec --help` lists `--incognito`, `--device`, and `--output-last-message`.
-2. Save this Gist's **wezexplain.lua** file in your home folder as **~/wezexplain.lua**. If you saved it to Downloads, run:
+2. Open [wezexplain.lua](./wezexplain.lua) in this repository and click **Download raw file**. If your browser saved it to Downloads, copy it to your home folder:
 
    ```sh
    cp -i ~/Downloads/wezexplain.lua ~/wezexplain.lua
