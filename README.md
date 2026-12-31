@@ -2,6 +2,14 @@
 
 Highlight a command, error, or log in WezTerm on macOS. Press **Cmd+E** to review the selection, then confirm to get a plain-English explanation from Perplexity in a pane below your shell. WezExplain does not run the selected command or apply suggested fixes.
 
+## Demo
+
+Watch WezExplain diagnose a Python `TypeError`, then explain what “Anonymous pages” means in the output of `vm_stat`.
+
+[Watch the full-resolution video (MP4, 42 seconds)](https://raw.githubusercontent.com/johnmuchow/WezExplain/main/media/wezexplain.mp4)
+
+![WezExplain opens a pane below the selected terminal text, explains a Python error, and interprets a macOS memory statistic.](./media/wezexplain.gif)
+
 ## Setup
 
 1. Install [WezTerm](https://wezterm.org/install/macos.html) and the [Perplexity CLI](https://github.com/perplexityai/perplexity). Run `perplexity login` if you haven't signed in. Check that `perplexity computer exec --help` lists `--incognito`, `--device`, and `--output-last-message`.
