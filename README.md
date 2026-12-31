@@ -30,7 +30,7 @@ Highlight a command, error, or log in WezTerm on macOS. Press **Cmd+E** to revie
 
 ## Try it in 30 seconds
 
-1. Run `ls -lh` in WezTerm. Drag across the **command itself**, excluding the shell prompt. Don't copy it.
+1. Run `ls -lh` in WezTerm. **Highlight the text** `ls -lh`, excluding the shell prompt. Don't copy it.
 2. Press **Cmd+E**. The bottom pane shows your selection. Nothing has been sent yet.
 3. Type **y** and press **Return** to send it, or just press **Return** to cancel.
 4. Read what `-l` and `-h` mean. Press **Esc** or **Return** to dismiss the answer.
